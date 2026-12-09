@@ -1,0 +1,7 @@
+{
+  "name": "faizan-md-baileys-official",
+  "version": "7.0.0-faizan.2",
+  "description": "Faizan-MD fork of official Baileys 7.0.0 (CJS bundle): companion_reg_refresh pairing fix, CB:status routing, view-once fanout + revealViewOnce, Android phone preset",
+  "main": "index.cjs",
+  "license": "MIT"
+}
